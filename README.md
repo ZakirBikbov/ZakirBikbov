@@ -130,7 +130,6 @@ A CRM platform for managing medical consultation requests.
 ## 💼 Availability & Contacts
 
 - Currently working as a Backend Developer
-- Open to remote Go backend opportunities
-- Location: Aktau, Kazakhstan
+- Open to international remote Go backend opportunities
 
 [![Email](https://img.shields.io/badge/Email-Contact_me-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:zakir.bikbov@gmail.com)
