@@ -5,9 +5,11 @@
 
 I'm a backend developer with 2+ years of commercial experience and 4+ years of overall development experience.
 
-My background includes microservices, API development, business process automation, database design, and integrations with external systems.
+I specialize in backend development, microservices, API design, business process automation, database design, and integrations with external systems.
 
-My commercial experience is primarily focused on Python (FastAPI) and TypeScript (NestJS). I'm currently expanding my expertise in Go through collaborative projects and exploring opportunities in Go backend development.
+My commercial background is primarily in Python (FastAPI) and TypeScript (NestJS). I also have hands-on experience building Go microservices, asynchronous processing systems, and backend services in collaborative projects.
+
+Currently focused on Go backend development and open to new opportunities.
 
 Based in Aktau, Kazakhstan.
 
@@ -29,12 +31,21 @@ Based in Aktau, Kazakhstan.
 ![gRPC](https://img.shields.io/badge/gRPC-244c5a?style=flat-square)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST-API-555555?style=flat-square)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![TypeORM](https://img.shields.io/badge/TypeORM-FE0803?style=flat-square)
 
 ### Databases & Storage
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=flat-square&logo=minio&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+
+### Messaging
+
+![NATS](https://img.shields.io/badge/NATS_JetStream-27AAE1?style=flat-square&logo=natsdotio&logoColor=white)
 
 ### Infrastructure & Tools
 
@@ -44,6 +55,8 @@ Based in Aktau, Kazakhstan.
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ---
 
