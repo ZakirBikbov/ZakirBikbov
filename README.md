@@ -49,6 +49,34 @@ Based in Aktau, Kazakhstan.
 
 ## 🚀 Selected Projects
 
+### [Labor Resource](https://github.com/ZakirBikbov/labor_resource_backend)
+
+A commercial workforce marketplace that automates order processing, worker assignment, and workforce management.
+
+**Stack:** Node.js, Express.js, TypeScript, MySQL, TypeORM, Redis, JWT, Nginx, PM2
+
+My contributions:
+- Developed the entire backend from scratch
+- Designed the database schema and REST API
+- Implemented authentication and authorization
+- Developed order and worker assignment workflows
+- Implemented caching and data validation
+- Configured application deployment
+- Contributed to frontend development
+
+### [GLAS.SU — SEO Booster](https://glas.su)
+
+A standalone Go microservice for automated SEO optimization of published content.
+
+**Stack:** Go, NATS JetStream, LLM APIs, Yandex Wordstat API
+
+My contributions:
+- SEO optimization pipeline
+- Asynchronous message processing
+- Integration with external APIs
+- Retry mechanisms, timeouts, and idempotency
+- Unit and integration testing
+
 ### [Media Service](https://github.com/GO-Masterskaya/media-service)
 
 A reusable media storage and asynchronous processing service developed as part of a collaborative Go project.
