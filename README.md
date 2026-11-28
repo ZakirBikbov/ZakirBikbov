@@ -3,15 +3,13 @@
 
 ### Backend Developer | Go · Python · TypeScript
 
-I'm a backend developer with 2+ years of commercial experience and 4+ years of overall development experience.
+I'm a backend developer with commercial experience in Node.js (NestJS, TypeScript) and Python (FastAPI).
 
-I specialize in backend development, microservices, API design, business process automation, database design, and integrations with external systems.
+I build microservices, design APIs and databases, automate business processes, and integrate backend services with external systems.
 
-My commercial background is primarily in Python (FastAPI) and TypeScript (NestJS). I also have hands-on experience building Go microservices, asynchronous processing systems, and backend services in collaborative projects.
+I also develop backend services in Go, with hands-on experience in asynchronous processing, idempotency, message brokers, and service reliability.
 
-Currently focused on Go backend development and open to new opportunities.
-
-Based in Aktau, Kazakhstan.
+My background in IT infrastructure informs how I design and troubleshoot services in production.
 
 ---
 
@@ -127,9 +125,11 @@ A CRM platform for managing medical consultation requests.
 
 ---
 
+
 ## 💼 Availability & Contacts
 
 - Currently working as a Backend Developer
-- Open to international remote Go backend opportunities
+- Open to international remote backend opportunities with Go, Node.js, or Python
+- Particularly interested in working with Go in production
 
 [![Email](https://img.shields.io/badge/Email-Contact_me-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:zakir.bikbov@gmail.com)
