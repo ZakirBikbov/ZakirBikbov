@@ -74,30 +74,6 @@ A CRM platform for managing medical consultation requests.
 - Idempotent operations
 - Integration and regression testing
 
-### Action Tracker
-
-An independently developed business process automation platform.
-
-**Stack:** Python, FastAPI, React, PostgreSQL, Docker
-
-- Visual workflow builder
-- Multi-tenant architecture
-- Role-based access control
-- Task and process management
-- Database optimization
-- Production deployment
-
-### MindGame
-
-An experimental simulation of autonomous agents and decision-making.
-
-**Stack:** Python, FastAPI, React, SQLite, Ollama
-
-- Agent-based behavioral simulation
-- LLM-assisted decision-making
-- Dynamic needs, thoughts, and social interactions
-- Algorithmic behavior modeling
-
 ---
 
 ## 📚 Current Focus
